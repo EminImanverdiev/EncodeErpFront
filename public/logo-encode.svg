@@ -1,0 +1,29 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Outer circle -->
+  <circle cx="100" cy="100" r="95" fill="none" stroke="#2c4293" stroke-width="8"/>
+  <circle cx="100" cy="100" r="85" fill="none" stroke="#2c4293" stroke-width="8"/>
+  
+  <!-- Connection nodes and lines -->
+  <!-- Top right node -->
+  <circle cx="130" cy="70" r="8" fill="#2c4293"/>
+  <circle cx="130" cy="70" r="4" fill="white"/>
+  
+  <!-- Middle top node -->
+  <circle cx="120" cy="90" r="6" fill="#2c4293"/>
+  <circle cx="120" cy="90" r="3" fill="white"/>
+  
+  <!-- Middle right node -->
+  <circle cx="125" cy="115" r="6" fill="#2c4293"/>
+  <circle cx="125" cy="115" r="3" fill="white"/>
+  
+  <!-- Bottom right node -->
+  <circle cx="115" cy="140" r="8" fill="#2c4293"/>
+  <circle cx="115" cy="140" r="4" fill="white"/>
+  
+  <!-- Bottom left node -->
+  <circle cx="80" cy="135" r="8" fill="#2c4293"/>
+  <circle cx="80" cy="135" r="4" fill="white"/>
+  
+  <!-- Connection lines -->
+  <polyline points="130,70 120,90 125,115 115,140 80,135" fill="none" stroke="#2c4293" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
